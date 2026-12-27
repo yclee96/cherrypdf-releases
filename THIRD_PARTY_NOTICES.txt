@@ -1,0 +1,82 @@
+THIRD-PARTY NOTICES
+The application's proprietary license does not replace the licenses below.
+Libraries are used unmodified. Exact installed package versions are recorded
+in licenses/versions.txt. Complete license texts and dependency notices are
+included in licenses/, copied from the installed distributions.
+
+PDFium — BSD-3-Clause, Copyright 2014 The PDFium Authors.
+Source: https://pdfium.googlesource.com/pdfium/
+Build: licenses/versions.txt (PDFium commit recorded from the actual DLL package).
+See licenses/pypdfium2-5.16.1/BUILD_LICENSES/pdfium.txt and the entire
+BUILD_LICENSES directory for the actual binary's bundled components. This
+includes FreeType, HarfBuzz, ICU, image codecs, Abseil and other dependencies.
+The build license collection is shipped in full rather than dropping optional
+component notices based on assumptions about binary build flags.
+
+pypdfium2 5.16.1 — Apache-2.0 / BSD-3-Clause.
+Copyright pypdfium2-team and contributors.
+Source: https://github.com/pypdfium2-team/pypdfium2/tree/5.16.1
+Licenses: licenses/pypdfium2-5.16.1/LICENSES/.
+
+pikepdf 10.19.0 — Mozilla Public License 2.0 (file-level copyleft).
+Copyright James R. Barlow and contributors.
+Source: https://github.com/pikepdf/pikepdf/tree/v10.19.0
+License: licenses/pikepdf-10.19.0/LICENSE.txt.
+pikepdf's own source files have not been modified. Any future modifications
+to MPL-covered files must remain available under MPL-2.0; this does not
+require publishing independent application files.
+Bundled qpdf — Apache-2.0; source: https://github.com/qpdf/qpdf
+See licenses/pikepdf-10.19.0/third-party-licenses/ for qpdf, OpenSSL, zlib,
+libjpeg-turbo and other bundled dependency notices, including their mapping.
+
+Qt / PySide6 / Shiboken6 6.12.1 — used under LGPL-3.0.
+Copyright The Qt Company Ltd. and other contributors.
+The DLLs and extension modules are dynamically loaded in the onedir build.
+Licenses: licenses/LGPL-3.0.txt and licenses/GPL-3.0.txt.
+Sources: https://code.qt.io/cgit/qt/qtbase.git/
+         https://code.qt.io/cgit/pyside/pyside-setup.git/
+         https://download.qt.io/official_releases/qt/6.12/6.12.1/
+LGPL libraries may be modified or replaced with interface-compatible versions;
+reverse engineering for debugging such library modifications is permitted.
+Replacement instructions: close the application, back up its installation,
+replace the matching Qt6*.dll, PySide6/*.pyd and shiboken6 binaries inside
+_internal/PySide6 and _internal/shiboken6 (and matching plugins as needed),
+then restart. Use x64 / CPython 3.13 / Qt 6.12-compatible binaries. There is no
+signature check or technical restriction preventing replacement. Application
+source code need not be rebuilt to replace these shared libraries.
+Corresponding-source offer: for at least three years after distribution,
+and as long as spare parts or customer support for this version are offered,
+recipients may request a copy of the complete corresponding source of the
+LGPL libraries and any modifications, including required build information,
+for no more than the reasonable cost of conveying it. Contact yclee96 via
+the Issues page of the application's public releases repository. This offer
+is in addition to upstream source links and covers the supplied library versions.
+
+Pretendard — SIL Open Font License 1.1.
+Copyright (c) 2021 Kil Hyung-jin, with Reserved Font Name Pretendard.
+Source: https://github.com/orioncactus/pretendard
+License: licenses/Pretendard-OFL-1.1.txt.
+
+Pillow — HPND and bundled component licenses.
+Source: https://github.com/python-pillow/Pillow
+License: licenses/pillow-13.0.0/LICENSE (includes component notices).
+Python — PSF and included third-party notices: licenses/Python.txt.
+lxml — BSD and bundled libxml2/libxslt notices: licenses/lxml-6.2.1/.
+packaging — Apache-2.0 / BSD: licenses/packaging-26.4/.
+PyInstaller bootloader — GPL with the distribution exception:
+licenses/pyinstaller-6.22.3/COPYING.txt. The exception permits distribution
+of independent applications built with PyInstaller under their own terms.
+
+한국어 안내
+이 앱의 개인·업무용 무료 사용 조건은 LICENSE.txt에 있습니다. 위 제3자
+라이브러리는 각자의 라이선스가 우선하며 앱 자체와 라이선스가 다릅니다.
+Qt/PySide6는 동적 링크하므로 호환 라이브러리로 교체할 수 있습니다.
+수정 라이브러리 디버깅을 위한 역공학을 허용합니다. Qt 소스 제공 안내와
+교체 방법은 위 영문 안내를 참고하세요. MPL 대상 pikepdf 파일을 수정해
+배포하는 경우 해당 파일의 소스를 MPL로 제공해야 합니다.
+
+Verification references:
+https://www.qt.io/development/open-source-lgpl-obligations
+https://www.qt.io/faq/qt-open-source-licensing
+https://github.com/pikepdf/pikepdf/blob/main/third-party-licenses/README.md
+https://github.com/pypdfium2-team/pypdfium2/blob/main/README.md
