@@ -1,4 +1,4 @@
-샤샥 무료 사용 라이선스
+체리PDF 무료 사용 라이선스
 Copyright (c) 2026 yclee96
 
 개인 및 업무 목적(상업 환경 포함)으로 이 프로그램을 무료로 사용할 수 있습니다.
@@ -13,7 +13,7 @@ Copyright (c) 2026 yclee96
 부여하는 권리를 제한하지 않습니다. LGPL 라이브러리의 수정·교체와 그 수정 사항의
 디버깅을 위한 역공학도 허용됩니다. THIRD_PARTY_NOTICES.txt 및 licenses/를 참조하세요.
 
-Shashak Free Use License
+CherryPDF Free Use License
 Copyright (c) 2026 yclee96
 
 Permission is granted to use this application free of charge for personal and

@@ -1,6 +1,8 @@
-# 샤샥 (Shashak)
+<img src="docs/logo.png" width="96" alt="체리PDF">
 
-종이를 빠르게 넘기는 ‘샤샥’ 소리처럼, 문서를 간편하게 다루는 광고 없는 무료 Windows PDF 편집기입니다.
+# 체리PDF (CherryPDF)
+
+체리피커처럼, PDF 프로그램에서 꼭 필요한 기능만 골라 담은 프로그램.
 
 An ad-free PDF editor for Windows with Korean text, stamps, annotations and forms.
 
@@ -23,16 +25,16 @@ An ad-free PDF editor for Windows with Korean text, stamps, annotations and form
 
 ## 설치
 
-1. [공개 릴리스 페이지](https://github.com/yclee96/shashak-releases/releases)에서 `Shashak-Setup-1.0.0.exe`를 내려받습니다.
+1. [공개 릴리스 페이지](https://github.com/yclee96/cherrypdf-releases/releases)에서 `CherryPDF-Setup-1.2.0.exe`를 내려받습니다.
 2. 설치 파일을 실행합니다. 현재 사용자 설치가 기본이며 모든 사용자 설치와 바탕화면 바로가기는 선택할 수 있습니다.
-3. 설치 마지막 화면의 **기본 PDF 앱으로 지정하기**에서 Windows 설정을 열고 PDF 연결을 **샤샥**으로 선택합니다. 설치 후에는 **도움말 → 기본 PDF 앱으로 지정…**으로 설정할 수 있습니다.
+3. 설치 마지막 화면의 **기본 PDF 앱으로 지정하기**에서 Windows 설정을 열고 PDF 연결을 **체리PDF**로 선택합니다. 설치 후에는 **도움말 → 기본 PDF 앱으로 지정…**으로 설정할 수 있습니다.
 
-실행 파일을 직접 이용하려면 `Shashak.exe`와 `_internal` 폴더를 함께 유지하세요.
 
 ## 시스템 요구사항
 
 Windows 10/11 64비트. 설치본에는 Python과 필요한 라이브러리가 포함됩니다.
-도장·최근 파일·설정은 `%APPDATA%\Shashak`에 저장되며 제거 시 남습니다.
+도장·최근 파일·설정은 `%APPDATA%\CherryPDF`에 저장되며 제거 시 남습니다.
+이전 버전에서 업그레이드하면 설치 모드를 유지하고 프로그램 폴더를 CherryPDF로 옮깁니다. 첫 실행 시 새 데이터 폴더가 없으면 기존 설정·도장·최근 파일을 복사하며 원본은 보존합니다. 기존 PDF 연결은 설치 마지막 안내에서 다시 지정할 수 있습니다.
 
 ## 사용법
 
@@ -70,7 +72,7 @@ Windows 10/11 64비트. 설치본에는 Python과 필요한 라이브러리가 �
 - OCR·Office 변환·암호 PDF·기존 본문 수정·인증서 생성/검증은 지원하지 않습니다.
 - XFA·JavaScript 계산·리치 텍스트·리스트 다중 선택 편집은 지원하지 않습니다.
 - 인쇄는 최대 300dpi 이미지 방식입니다. 대용량 문서는 메모리를 더 사용하며 증분 저장을 반복하면 파일 크기가 증가할 수 있습니다.
-- 물리 프린터 출력은 아직 실기기에서 충분히 확인하지 않았습니다.
+- 실제 모두싸인 문서·물리 프린터·Windows 설치/제거는 별도 실환경 확인이 필요합니다. 합성 PDF와 독립 Windows PDF 렌더러로 양식·한글·서명 외형을 검증했습니다.
 
 ## 라이선스
 
